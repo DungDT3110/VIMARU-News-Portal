@@ -215,3 +215,7 @@ docker compose up --build
 ```
 
 Bước này chỉ nhằm xác nhận cả 3 service chạy được và giao tiếp đúng trước khi tiến hành các mốc deploy ở mục 6.
+## Development Workflow
+
+- `main`: nhánh chính của dự án.
+- `develop`: nhánh dùng cho quá trình phát triển và kiểm thử trước khi đưa vào `main`.
